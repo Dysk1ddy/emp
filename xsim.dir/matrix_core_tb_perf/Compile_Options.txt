@@ -1,0 +1,1 @@
+--debug "typical" "matrix_core_tb" -s "matrix_core_tb_perf" 

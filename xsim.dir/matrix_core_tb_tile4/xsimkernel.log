@@ -1,0 +1,7 @@
+Running: xsim.dir/matrix_core_tb_tile4/xsimk.exe -runall -simmode gui -wdb matrix_core_tb_tile4.wdb -simrunnum 0 -socket 58274
+Design successfully loaded
+Design Loading Memory Usage: 10824 KB (Peak: 10824 KB)
+Design Loading CPU Usage: 61 ms
+Simulation completed
+Simulation Memory Usage: 11824 KB (Peak: 11824 KB)
+Simulation CPU Usage: 93 ms

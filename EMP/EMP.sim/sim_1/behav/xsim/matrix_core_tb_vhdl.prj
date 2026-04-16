@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../../fpga/rtl/matrix_pkg.vhd" \
+"../../../../../fpga/rtl/matrix_mac.vhd" \
+"../../../../../fpga/rtl/matrix_core.vhd" \
+"../../../../../fpga/tb/matrix_core_tb.vhd" \
+
+# Do not sort compile order
+nosort

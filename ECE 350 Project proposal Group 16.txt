@@ -1,0 +1,32 @@
+ECE 350 Project proposal (Group 16)
+Names: John Dai, Gavin Mcgee
+Project name: Embedded Matrix Processor
+
+Components used: Pi 4B, Basys 3 board, breadboard, GPIO adapter, wires.
+Description of project:
+To demonstrate hardware acceleration and performance analysis by offloading matrix
+multiplication tasks from the Pi 4B to a Basys 3 board instead.
+3x3 and 16x16 matrices are computed on the Pi as a baseline, and the same matrices are
+offloaded to a Basys 3, computed on the FPGA, and the results are sent back to the Pi. The
+results are then compared to show the increase in computation speed, and how larger
+matrices scale compared to smaller matrices (16x16 vs 3x3)
+There are 2 ways to interface the Pi and Basys 3: UART (Universal Asynchronous ReceiverTransmitter) or SPI (Serial Peripheral Interface). SPI is used because it has a much higher
+bandwidth to reduce performance bottleneck due to latency from data transfer.
+The Pi and Basys 3 will be interfaced together using SPI at 50Mhz on GPIO 8, 9, 10, 11 on
+the Pi onto the slave interface on the Basys 3 using wires.
+Block diagram:
+
+The language used for the Pi will be Python with Numpy, while the Basys 3 will use VHDL.
+This is a major factor affecting the theoretical results.
+The method used for the computation of the matrices will be hybrid architecture.
+
+Theoretical results:
+Around 1.6x faster for the Basys 3 method for 3x3 matrix, 1.2x faster for 16x16 compared to
+computing on Pi using Numpy. Majority of time used to obtain results for the matrix
+multiplication is for the SPI overhead bottleneck. If the communication time between the
+Basys 3 and Pi becomes negligible, the Basys 3 method would be much faster.
+However, if C was used instead of Python, the Pi would be much faster, since C is lower
+level than Python. The Pi is also significantly faster in hardware than the Basys 3 at 1 GHz+
+compared to the Basys 3 at 100Mhz~.
+
+

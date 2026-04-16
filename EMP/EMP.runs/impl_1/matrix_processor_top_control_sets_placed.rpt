@@ -1,0 +1,353 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Apr 13 01:30:31 2026
+| Host         : Angel running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file matrix_processor_top_control_sets_placed.rpt
+| Design       : matrix_processor_top
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |   275 |
+|    Minimum number of control sets                        |   275 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    50 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |   275 |
+| >= 0 to < 4        |     0 |
+| >= 4 to < 6        |     6 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     3 |
+| >= 10 to < 12      |     0 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |   266 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               4 |            2 |
+| No           | No                    | Yes                    |              22 |            4 |
+| No           | Yes                   | No                     |              26 |           19 |
+| Yes          | No                    | No                     |               0 |            0 |
+| Yes          | No                    | Yes                    |               8 |            2 |
+| Yes          | Yes                   | No                     |            4330 |         1993 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------------+-----------------------------------------------------+-----------------------------------------------------+------------------+----------------+--------------+
+|     Clock Signal     |                    Enable Signal                    |                   Set/Reset Signal                  | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------------+-----------------------------------------------------+-----------------------------------------------------+------------------+----------------+--------------+
+|  clk100mhz_IBUF_BUFG | spi_frontend/FSM_sequential_parser_state[3]_i_2_n_0 | spi_frontend/FSM_sequential_parser_state[3]_i_1_n_0 |                1 |              4 |         4.00 |
+|  clk100mhz_IBUF_BUFG |                                                     |                                                     |                2 |              4 |         2.00 |
+|  clk100mhz_IBUF_BUFG |                                                     | spi_frontend/FSM_sequential_parser_state[3]_i_1_n_0 |                2 |              4 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/CEA2                             | btnC_IBUF                                           |                1 |              4 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/col_reg[3]_i_1_n_0               | btnC_IBUF                                           |                1 |              4 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/dim_reg[0]                       | btnC_IBUF                                           |                1 |              5 |         5.00 |
+|  spi_sclk_io         | spi_frontend/rx_byte_sclk[7]_i_1_n_0                | btnC_IBUF                                           |                2 |              8 |         4.00 |
+|  clk100mhz_IBUF_BUFG | spi_frontend/rx_seen_clk0                           | spi_frontend/FSM_sequential_parser_state[3]_i_1_n_0 |                3 |              8 |         2.67 |
+|  clk100mhz_IBUF_BUFG | spi_frontend/write_count[8]_i_1_n_0                 | spi_frontend/FSM_sequential_parser_state[3]_i_1_n_0 |                3 |              9 |         3.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[143]_6[0]             | btnC_IBUF                                           |                3 |             16 |         5.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[138]_187[0]           | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[144]_230[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[150]_180[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[116]_143[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[149]_177[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[156]_7[0]             | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[114]_142[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[10]_193[0]            | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[11]_96[0]             | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[105]_156[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[12]_15[0]             | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[133]_178[0]           | btnC_IBUF                                           |                3 |             16 |         5.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[129]_213[0]           | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[104]_155[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[130]_217[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[137]_184[0]           | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[113]_141[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[117]_144[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[140]_5[0]             | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[146]_218[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[101]_153[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[141]_34[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[14]_40[0]             | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[122]_148[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[111]_58[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[183]_88[0]            | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[154]_186[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[155]_94[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[121]_147[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[157]_8[0]             | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[103]_86[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[158]_9[0]             | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[102]_154[0]           | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[100]_152[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[118]_145[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[112]_140[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[125]_33[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[145]_214[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[147]_67[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[110]_45[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[123]_103[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[124]_21[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[115]_76[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[108]_20[0]            | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[139]_95[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[109]_32[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[128]_229[0]           | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[119]_87[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[134]_181[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[107]_102[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[127]_59[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[13]_27[0]             | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[142]_47[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[120]_146[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[106]_157[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[126]_46[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[169]_182[0]           | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[159]_10[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[17]_195[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[185]_234[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[21]_197[0]            | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[214]_127[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[220]_24[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[221]_37[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[222]_50[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[166]_179[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[162]_219[0]           | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[174]_13[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[160]_231[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[175]_14[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[181]_232[0]           | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[170]_185[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[182]_233[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[188]_22[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[189]_35[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[161]_215[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[191]_60[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[194]_133[0]           | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[171]_93[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[195]_77[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[204]_23[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[209]_123[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[20]_222[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[193]_132[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[210]_124[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[197]_135[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[173]_12[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[198]_136[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[19]_70[0]             | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[206]_49[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[15]_53[0]             | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[186]_235[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[172]_11[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[200]_137[0]           | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[202]_139[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[196]_134[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[18]_196[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[187]_104[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[165]_176[0]           | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[192]_131[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[1]_188[0]             | btnC_IBUF                                           |               12 |             16 |         1.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[203]_105[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[16]_194[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[199]_89[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[201]_138[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[205]_36[0]            | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[179]_65[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[207]_61[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[212]_125[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[213]_126[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[208]_122[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[190]_48[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[215]_90[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[216]_128[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[217]_129[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[218]_130[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[211]_78[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[163]_66[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[219]_106[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[51]_72[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[53]_208[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[232]_119[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[233]_120[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[54]_209[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[55]_83[0]             | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[236]_25[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[224]_113[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[27]_97[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[45]_29[0]             | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[226]_115[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[239]_63[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[24]_226[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[29]_28[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[237]_38[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[235]_107[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[244]_111[0]           | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[26]_200[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[30]_41[0]             | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[31]_54[0]             | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[34]_203[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[234]_121[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[47]_55[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[3]_69[0]              | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[49]_212[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[248]_112[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[231]_91[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[253]_39[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[25]_199[0]            | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[240]_108[0]           | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[28]_16[0]             | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[242]_110[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[46]_42[0]             | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[35]_71[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[22]_198[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[37]_204[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[40]_227[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[254]_52[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[23]_81[0]             | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[32]_201[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[227]_79[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[247]_92[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[2]_189[0]             | btnC_IBUF                                           |               12 |             16 |         1.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[39]_82[0]             | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[228]_116[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[225]_114[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[229]_117[0]           | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[230]_118[0]           | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[255]_64[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[42]_207[0]            | btnC_IBUF                                           |                3 |             16 |         5.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[43]_98[0]             | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[241]_109[0]           | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[44]_17[0]             | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[33]_202[0]            | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[252]_26[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[36]_223[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[4]_221[0]             | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[50]_216[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[52]_224[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[223]_62[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[238]_51[0]            | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[38]_205[0]            | btnC_IBUF                                           |                3 |             16 |         5.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[41]_206[0]            | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[48]_220[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[83]_74[0]             | btnC_IBUF                                           |               14 |             16 |         1.14 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[99]_75[0]             | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[95]_57[0]             | btnC_IBUF                                           |               12 |             16 |         1.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[70]_172[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[5]_190[0]             | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[65]_168[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[74]_175[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[9]_192[0]             | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[7]_80[0]              | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[58]_211[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[84]_161[0]            | btnC_IBUF                                           |               12 |             16 |         1.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[71]_84[0]             | btnC_IBUF                                           |                3 |             16 |         5.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[92]_19[0]             | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[67]_73[0]             | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[78]_43[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[76]_18[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[94]_44[0]             | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[60]_1[0]              | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[66]_169[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[64]_167[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[56]_228[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[89]_165[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[61]_2[0]              | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[73]_174[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[96]_149[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[63]_4[0]              | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[81]_159[0]            | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[86]_163[0]            | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[8]_225[0]             | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[75]_100[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[82]_160[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[69]_171[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[77]_30[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[80]_158[0]            | btnC_IBUF                                           |               13 |             16 |         1.23 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[85]_162[0]            | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[87]_85[0]             | btnC_IBUF                                           |               12 |             16 |         1.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[72]_173[0]            | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[88]_164[0]            | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[57]_210[0]            | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[90]_166[0]            | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[91]_101[0]            | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[97]_150[0]            | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[98]_151[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[62]_3[0]              | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[93]_31[0]             | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[68]_170[0]            | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[6]_191[0]             | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[59]_99[0]             | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[79]_56[0]             | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | spi_frontend/a_addr[7]_i_1_n_0                      | btnC_IBUF                                           |                3 |             16 |         5.33 |
+|  clk100mhz_IBUF_BUFG | spi_frontend/b_addr[7]_i_1_n_0                      | btnC_IBUF                                           |                3 |             16 |         5.33 |
+|  clk100mhz_IBUF_BUFG | spi_frontend/matrix_elements[7]_i_1_n_0             | btnC_IBUF                                           |                3 |             16 |         5.33 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[153]_183[0]           | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/a_rd_addr[7]_i_1_n_0             | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[131]_68[0]            | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[0][15]_i_1_n_0        | btnC_IBUF                                           |                4 |             16 |         4.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[167][15]_i_1_n_0      | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[246][15]_i_1_n_0      | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[251][15]_i_1_n_0      | btnC_IBUF                                           |               10 |             16 |         1.60 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[245][15]_i_1_n_0      | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[132][15]_i_1_n_0      | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[135][15]_i_1_n_0      | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[136][15]_i_1_n_0      | btnC_IBUF                                           |                5 |             16 |         3.20 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[243][15]_i_1_n_0      | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[250][15]_i_1_n_0      | btnC_IBUF                                           |               11 |             16 |         1.45 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[177][15]_i_1_n_0      | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[178][15]_i_1_n_0      | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[180][15]_i_1_n_0      | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[148][15]_i_1_n_0      | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[249][15]_i_1_n_0      | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[168][15]_i_1_n_0      | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[152][15]_i_1_n_0      | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[184][15]_i_1_n_0      | btnC_IBUF                                           |                8 |             16 |         2.00 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[176][15]_i_1_n_0      | btnC_IBUF                                           |                6 |             16 |         2.67 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[164][15]_i_1_n_0      | btnC_IBUF                                           |                9 |             16 |         1.78 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/result_mem[151][15]_i_1_n_0      | btnC_IBUF                                           |                7 |             16 |         2.29 |
+|  clk100mhz_IBUF_BUFG |                                                     | btnC_IBUF                                           |               17 |             22 |         1.29 |
+|  spi_sclk_io         |                                                     | btnC_IBUF                                           |                4 |             22 |         5.50 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/checksum_reg[0]                  | btnC_IBUF                                           |                9 |             32 |         3.56 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/state[0]                         | btnC_IBUF                                           |                8 |             34 |         4.25 |
+|  clk100mhz_IBUF_BUFG | spi_frontend/result_index[8]_i_1_n_0                | spi_frontend/FSM_sequential_parser_state[3]_i_1_n_0 |               11 |             34 |         3.09 |
+|  clk100mhz_IBUF_BUFG | matrix_accelerator/CEC                              | btnC_IBUF                                           |               11 |             36 |         3.27 |
++----------------------+-----------------------------------------------------+-----------------------------------------------------+------------------+----------------+--------------+
+
+

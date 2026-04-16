@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "matrix_processor_top_behav" "xil_defaultlib.matrix_processor_top" -log "elaborate.log" 

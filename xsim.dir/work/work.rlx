@@ -1,0 +1,10 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_core.vhd,1776027292,vhdl2008,C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_processor_top.vhd;C:/Users/thato/Documents/ECE350/Project/fpga/tb/matrix_core_tb.vhd,,,matrix_core,,,,,,,,
+C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_mac.vhd,1775746447,vhdl2008,C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_core.vhd,,,matrix_mac,,,,,,,,
+C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_pkg.vhd,1776057315,vhdl2008,C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_core.vhd;C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_mac.vhd;C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_processor_top.vhd;C:/Users/thato/Documents/ECE350/Project/fpga/rtl/spi_matrix_slave.vhd;C:/Users/thato/Documents/ECE350/Project/fpga/tb/matrix_core_tb.vhd,,,matrix_pkg,,,,,,,,
+C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_processor_top.vhd,1776027297,vhdl2008,,,,matrix_processor_top,,,,,,,,
+C:/Users/thato/Documents/ECE350/Project/fpga/rtl/spi_matrix_slave.vhd,1776049430,vhdl2008,C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_processor_top.vhd,,,spi_matrix_slave,,,,,,,,
+C:/Users/thato/Documents/ECE350/Project/fpga/tb/matrix_core_tb.vhd,1776057329,vhdl2008,,,,matrix_core_tb,,,,,,,,

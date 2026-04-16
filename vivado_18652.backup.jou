@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun Apr 12 14:58:54 2026
+# Process ID         : 18652
+# Current directory  : C:/Users/thato/Documents/ECE350/Project
+# Command line       : vivado.exe -mode batch -source C:\Users\thato\Documents\ECE350\Project\synth_debug.tcl
+# Log file           : C:/Users/thato/Documents/ECE350/Project/vivado.log
+# Journal file       : C:/Users/thato/Documents/ECE350/Project\vivado.jou
+# Running On         : Angel
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-1360P
+# CPU Frequency      : 2611 MHz
+# CPU Physical cores : 12
+# CPU Logical cores  : 16
+# Host memory        : 16907 MB
+# Swap memory        : 15032 MB
+# Total Virtual      : 31940 MB
+# Available Virtual  : 12738 MB
+#-----------------------------------------------------------
+source {C:\Users\thato\Documents\ECE350\Project\synth_debug.tcl}

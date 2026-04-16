@@ -1,0 +1,4 @@
+Time resolution is 1 ps
+Note: matrix_core_tb passed
+Time: 615 ns  Iteration: 0  Process: /matrix_core_tb/stimulus  File: C:/Users/thato/Documents/ECE350/Project/fpga/tb/matrix_core_tb.vhd
+$stop called at time : 615 ns : File "C:/Users/thato/Documents/ECE350/Project/fpga/tb/matrix_core_tb.vhd" Line 110

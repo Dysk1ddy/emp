@@ -1,0 +1,11 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_pkg.vhd" into library work
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_mac.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'matrix_mac'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_core.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'matrix_core'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/thato/Documents/ECE350/Project/fpga/rtl/spi_matrix_slave.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'spi_matrix_slave'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/thato/Documents/ECE350/Project/fpga/rtl/matrix_processor_top.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'matrix_processor_top'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/thato/Documents/ECE350/Project/fpga/tb/matrix_core_tb.vhd" into library work
+INFO: [VRFC 10-3107] analyzing entity 'matrix_core_tb'
